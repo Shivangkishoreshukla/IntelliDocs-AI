@@ -20,6 +20,20 @@ No paid APIs, cloud vector databases, or hosted inference services are used. The
 
 [Watch the screen recording](docs/media/demo.mp4).
 
+## Screenshots
+
+### Dashboard
+
+![IntelliDocs AI dashboard](docs/media/screenshots/dashboard.jpeg)
+
+### Document library
+
+![IntelliDocs AI document library](docs/media/screenshots/documents.jpeg)
+
+### AI chat with page citations
+
+![IntelliDocs AI chat with page citations](docs/media/screenshots/ai-chat.jpeg)
+
 ## Architecture
 
 ```text
